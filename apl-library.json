@@ -3,7 +3,7 @@
  "package": "cropwiseworker",
  "version": "1.0.0",
  "title": "مكتبة cropwiseworker للغة APL",
- "description": "مكتبة cropwiseworker للغة APL. كلمات عربية للغة APL تلف حزمة cropwiseworker.",
+ "description": "التعامل مع منصة Cropwise للزراعة بأسماء عربية: المصادقة، وإنشاء صفوف البساتين، ومجموعات البيانات.",
  "entry": "cropwiseworker_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
